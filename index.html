@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paytm - India's Most Trusted Payments App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://pwebassets.paytm.com/commonwebassets/paytmweb/header/images/logo_new.svg"
+                    alt="Paytm Logo">
+            </div>
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <div class="nav-link">
+                    <span>Recharge & Bills</span>
+                    <i class="fas fa-angle-down"></i>
+                    <ul class="dropdown-menu">
+                        <li>Mobile Recharge</li>
+                        <li>Electricity Bill</li>
+                        <li>DTH Recharge</li>
+                        <li>Municipal Bill</li>
+                        <li>Water Bill</li>
+                        <li>Gas & Cylinder</li>
+                        <li>Loan EMI</li>
+                        <li>Insurance Premium</li>
+                        <li>Challan</li>
+                    </ul>
+                </div>
+
+                <div class="nav-link">
+                    <span>Ticket Booking</span>
+                    <i class="fas fa-angle-down"></i>
+                    <ul class="dropdown-menu">
+                        <li>Flight Tickets</li>
+                        <li>Train Tickets</li>
+                        <li>Bus Tickets</li>
+                    </ul>
+                </div>
+
+                <div class="nav-link">
+                    <span>Payments & Services</span>
+                    <i class="fas fa-angle-down"></i>
+                    <ul class="dropdown-menu">
+                        <li>Payments</li>
+                        <li>Loans & Credit Cards</li>
+                        <li>Wealth</li>
+                    </ul>
+                </div>
+
+                <div class="nav-link">
+                    <span>Paytm for Business</span>
+                    <i class="fas fa-angle-down"></i>
+                    <ul class="dropdown-menu">
+                        <li>Online Payments</li>
+                        <li>Offline Payments</li>
+                        <li>Business Software</li>
+                        <li>Business Lending</li>
+                        <li>Insurance</li>
+                        <li>For Developers - API</li>
+                    </ul>
+                </div>
+
+                <div class="nav-link">
+                    <span>Company</span>
+                    <i class="fas fa-angle-down"></i>
+                    <ul class="dropdown-menu">
+                        <li>About</li>
+                        <li>Investor Relations</li>
+                        <li>Sustainability</li>
+                        <li>Blog</li>
+                        <li>Latest News</li>
+                        <li>Contact Us</li>
+                        <li>Customer Care</li>
+                        <li>Career</li>
+                        <li>CSR</li>
+                        <li>Terms & Conditions</li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#" class="download-btn">
+                    <i class="fa-solid fa-download"></i>
+                    Download App
+                </a>
+                <button class="btn btn-primary">Sign In</button>
+
+                <!-- Mobile Toggle -->
+                <div class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav" id="mobileNav">
+            <div class="mobile-nav-header">
+                <div class="logo">
+                    <img src="./assets/logo_new.svg" alt="Paytm Logo">
+                </div>
+                <div class="mobile-close" id="mobileClose">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="mobile-nav-links">
+                <!-- Recharge & Bills -->
+                <div class="mobile-nav-item">
+                    <div class="mobile-nav-main" data-target="recharge">
+                        <span>Recharge & Bills</span>
+                        <i class="fas fa-angle-down"></i>
+                    </div>
+                    <ul class="mobile-submenu" id="recharge">
+                        <li>Mobile Recharge</li>
+                        <li>Electricity Bill</li>
+                        <li>DTH Recharge</li>
+                        <li>Municipal Bill</li>
+                        <li>Water Bill</li>
+                        <li>Gas & Cylinder</li>
+                        <li>Loan EMI</li>
+                        <li>Insurance Premium</li>
+                        <li>Challan</li>
+                    </ul>
+                </div>
+
+                <!-- Ticket Booking -->
+                <div class="mobile-nav-item">
+                    <div class="mobile-nav-main" data-target="ticket">
+                        <span>Ticket Booking</span>
+                        <i class="fas fa-angle-down"></i>
+                    </div>
+                    <ul class="mobile-submenu" id="ticket">
+                        <li>Flight Tickets</li>
+                        <li>Train Tickets</li>
+                        <li>Bus Tickets</li>
+                    </ul>
+                </div>
+
+                <!-- Payments & Services -->
+                <div class="mobile-nav-item">
+                    <div class="mobile-nav-main" data-target="payments">
+                        <span>Payments & Services</span>
+                        <i class="fas fa-angle-down"></i>
+                    </div>
+                    <ul class="mobile-submenu" id="payments">
+                        <li>Payments</li>
+                        <li>Loans & Credit Cards</li>
+                        <li>Wealth</li>
+                    </ul>
+                </div>
+
+                <!-- Paytm for Business -->
+                <div class="mobile-nav-item">
+                    <div class="mobile-nav-main" data-target="business">
+                        <span>Paytm for Business</span>
+                        <i class="fas fa-angle-down"></i>
+                    </div>
+                    <ul class="mobile-submenu" id="business">
+                        <li>Online Payments</li>
+                        <li>Offline Payments</li>
+                        <li>Business Software</li>
+                        <li>Business Lending</li>
+                        <li>Insurance</li>
+                        <li>For Developers - API</li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div class="mobile-nav-item">
+                    <div class="mobile-nav-main" data-target="company">
+                        <span>Company</span>
+                        <i class="fas fa-angle-down"></i>
+                    </div>
+                    <ul class="mobile-submenu" id="company">
+                        <li>About</li>
+                        <li>Investor Relations</li>
+                        <li>Sustainability</li>
+                        <li>Blog</li>
+                        <li>Latest News</li>
+                        <li>Contact Us</li>
+                        <li>Customer Care</li>
+                        <li>Career</li>
+                        <li>CSR</li>
+                        <li>Terms & Conditions</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-nav-actions">
+                <a href="#" class="download-btn mobile-download-btn" style="display: none;">
+                    <i class="fa-solid fa-download"></i>
+                    Download App
+                </a>
+                <button class="btn btn-primary" style="width: 100%;">Sign In</button>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <!-- <section class="hero-banner">
+                <img src="https://assetscdn1.paytm.com/images/catalog/view_item/3176129/27390681387427844.png"
+                    alt="Paytm Hero Banner">
+            </section> -->
+
+            <div class="services-section">
+                <h3 class="services-title">Recharges & Bill Payments</h3>
+                <div class="services-promo-wrapper">
+                    <section class="services-grid">
+
+                        <div class="service-card">
+                            <img
+                                src="https://assetscdn1.paytm.com/images/catalog/view_item/3179318/36886801089433092.png">
+                            <p>Mobile Recharge</p>
+                        </div>
+                        <div class="service-card">
+                            <img
+                                src="https://assetscdn1.paytm.com/images/catalog/view_item/3179317/36886820392724710.png">
+                            <p>DTH Recharge</p>
+                        </div>
+                        <div class="service-card">
+                            <img
+                                src="https://assetscdn1.paytm.com/images/catalog/view_item/3179320/36886837922197985.png">
+                            <p>Fastag Recharge</p>
+                        </div>
+                        <div class="service-card">
+                            <img
+                                src="https://assetscdn1.paytm.com/images/catalog/view_item/3179321/4291158023212300.png">
+                            <p>Electricity Bill</p>
+                        </div>
+                        <div class="service-card">
+                            <img
+                                src="https://assetscdn1.paytm.com/images/catalog/view_item/3179322/4291177446001440.png">
+                            <p>Loan EMI Payment</p>
+                        </div>
+                        <div class="service-card">
+                            <img
+                                src="https://assetscdn1.paytm.com/images/catalog/view_item/3179319/36886901834673050.png">
+                            <p>View All Products</p>
+                        </div>
+                    </section>
+                    <div class="promo-banne">
+                        <img src="https://assetscdn1.paytm.com/images/catalog/view_item/3171065/27389616900368101.png">
+                    </div>
+
+                </div>
+            </div>
+
+
+            <section class="promos">
+                <div class="banner1">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179326/36888278327861604.png">
+                </div>
+                <div class="banner2">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/3179327/36887667031536363.png">
+                </div>
+            </section>
+
+
+
+            <section class="promo-banners">
+                <div class="promo-banner">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2988609/4291841603322316.png"
+                        alt="Promo 3">
+                </div>
+                <div class="promo-banner">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/3022660/4291820506003774.png"
+                        alt="Promo 4">
+                </div>
+                <div class="promo-banner">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/3134667/36887499051496070.png"
+                        alt="Promo 5">
+                </div>
+            </section>
+
+            <!-- Travel Booking Section -->
+            <section class="travel-section">
+                <div class="travel-header">
+                    <div class="travel-options">
+                        <div class="travel-option">
+                            <img src="https://assetscdn1.paytm.com/images/wap/production/20260128/1769583668741.png"
+                                alt="Flights">
+                            <p>Flights</p>
+                        </div>
+                        <div class="travel-option">
+                            <img src="https://assetscdn1.paytm.com/images/wap/production/20260128/1769583668464.png"
+                                alt="Bus">
+                            <p>Bus</p>
+                        </div>
+                        <div class="travel-option">
+                            <img src="https://assetscdn1.paytm.com/images/wap/production/20260128/1769583668110.png"
+                                alt="Trains">
+                            <p>Trains</p>
+                        </div>
+                        <div class="travel-option">
+                            <img src="https://assetscdn1.paytm.com/images/wap/production/20260128/1769583667725.png"
+                                alt="International Flights">
+                            <p>Intl. Flights</p>
+                        </div>
+                    </div>
+                    <div class="travel-logo">
+                        <img src="https://paytmtravel-images-akamai.paytm.com/icons/Paytm_Travel_Logo.svg"
+                            alt="Paytm Travel">
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="booking-form">
+                    <div class="trip-type">
+                        <label>
+                            <input type="radio" name="tripType" checked> One Way
+                        </label>
+                        <label>
+                            <input type="radio" name="tripType"> Round Trip
+                        </label>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>From</label>
+                            <div class="form-value">
+                                <div>
+                                    <h4>Delhi</h4>
+                                    <p>(DEL)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-arrow">⇄</div>
+
+                        <div class="form-group">
+                            <label>To</label>
+                            <div class="form-value">
+                                <div>
+                                    <h4>Mumbai</h4>
+                                    <p>(BOM)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Depart</label>
+                            <div class="form-value">
+                                <h4>Fri, 23 Jan 26</h4>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Return</label>
+                            <div class="form-value">
+                                <h4 style="color: var(--paytm-light-blue);">Add Return</h4>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Passenger & Class</label>
+                            <div class="form-value">
+                                <h4>1 Traveller, Economy</h4>
+                                <i class="fas fa-angle-down"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="search-btn">Search Flights</button>
+                </div>
+
+                <!-- Special Fares -->
+                <div class="special-fares">
+                    <div class="fare-card">
+                        <strong>Armed Forces</strong>
+                        <small>Up to ₹600 off</small>
+                    </div>
+                    <div class="fare-card">
+                        <strong>Student</strong>
+                        <small>Extra Baggage</small>
+                    </div>
+                    <div class="fare-card">
+                        <strong>Senior Citizen</strong>
+                        <small>Up to ₹600 off</small>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Paytm UPI Feature -->
+            <section class="feature-section">
+                <div class="feature-content">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view/342367/1725447383123.png" alt="Paytm"
+                        class="paytm-logo">
+                    <h1>Pay anyone directly from your <span>bank account</span></h1>
+                    <p>Pay anyone, everywhere. Make contactless & secure payments in-stores or online using Paytm UPI or
+                        Directly from your Bank Account. Plus, send & receive money from anyone.</p>
+                    <div class="app-badges">
+                        <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834703/1725432129171.png"
+                            alt="Google Play">
+                        <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834704/1725432148873.png"
+                            alt="App Store">
+                    </div>
+                </div>
+                <div class="feature-image">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view/1752741641420.png" alt="Paytm UPI">
+                </div>
+            </section>
+
+            <!-- Customer Support -->
+            <section class="customer-support">
+                <div class="support-content">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2832559/1725599834382.png"
+                        alt="Customer Support">
+                    <h3>24x7 Trusted customer support to assist and help you in every part of your journey</h3>
+                </div>
+                <a href="#" class="support-link">
+                    Learn More
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </section>
+
+            <!-- Credit Cards Section -->
+            <section class="products-grid">
+                <div class="product-card bg-light-blue">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2988623/27220898816562102.png"
+                        alt="Credit Cards">
+                    <h1>One destination for <span>Credit Cards</span></h1>
+                    <p>Paytm HDFC, SBI Card & Axis Bank Credit Card with assured Cashback and incredible offers.</p>
+                    <button class="btn btn-outline">Apply Now <i class="fas fa-arrow-right"></i></button>
+                    <div class="product-image">
+                        <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2988623/27221716933469500.png"
+                            alt="Credit Cards Image">
+                    </div>
+                </div>
+
+                <div class="product-card bg-gradient">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2834804/1725623952233.png"
+                        alt="Insurance">
+                    <h1>Insurance ka <span>Super Market</span></h1>
+                    <p>A Smart, Simple & Transparent Platform to Explore & Purchase Insurance.</p>
+                    <button class="btn btn-outline">Get it Now <i class="fas fa-arrow-right"></i></button>
+                    <div class="product-image">
+                        <img src="https://assetscdn1.paytm.com/images/catalog/view_item/2988624/27217428616091880.png"
+                            alt="Insurance Image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Paytm Money Section -->
+            <section class="feature-section">
+                <div class="feature-content">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view/308774/1617696247991.png"
+                        alt="Paytm Money">
+                    <h2>Switch to Paytm Money.<br>Pay Less, Trade More.</h2>
+                    <h1 class="section-title">Margin Trading Facility (MTF) at 7.99%* p.a.</h1>
+                    <p>Get up to 4X Buying Power on 1200+ Stocks at Low Interest Rates with Margin Trading Facility by
+                        Paytm Money.</p>
+                    <button class="btn btn-primary">Invest With MTF <i class="fas fa-arrow-right"></i></button>
+                    <p class="disclaimer">Investment in securities market are subject to market risks, read all the
+                        related documents carefully before investing. The securities are quoted as an example and not as
+                        a recommendation. Margin Funding as subject to the provisions of SEBI Circular
+                        CIR/MRD/DP/54/2017 dated June 13, 2017, and the terms and conditions mentioned in rights and
+                        obligations statement issued by the Paytm Money Limited. For detailed disclaimer please visit:
+                        <span style="color:#15C0F3">https://www.paytmmoney.com</span>
+                    </p>
+                </div>
+                <div class="feature-image">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view/1763534762757.jpg" alt="Paytm Money">
+                </div>
+            </section>
+
+            <!-- Business Solutions -->
+            <section class="feature-section">
+                <div class="feature-content">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view/342368/1725447964962.png"
+                        alt="Paytm Business">
+                    <h1>Accept payments <span>online & offline</span></h1>
+                    <p>Millions of small & big businesses use Paytm to accept payments anywhere any time with a wide
+                        range of solutions for all kind of merchants</p>
+                    <button class="btn btn-primary">Learn More <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="feature-image">
+                    <img src="https://assetscdn1.paytm.com/images/catalog/view/1752735625336.png"
+                        alt="Business Solutions">
+                </div>
+            </section>
+
+
+
+
+            <!-- Top Navigation -->
+            <footer class="top-foot">
+                <div class="logo">Investor Relations</div>
+                <div class="foot-link"> </div>
+                <hr>
+
+
+                <!-- Accordion Section -->
+                <section class="accordion-container">
+
+                    <div class="accordion-item">
+                        <button class="accordion">More about Paytm</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Company</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Career</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Recharge & pay bills</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Pay Loan EMI, Insurance Premiums & Education Fee</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Book Travel & Entertainment</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Investments & Miscellaneous</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Loans and Credit Cards</button>
+                        <div class="panel"></div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion">Financial Tools & Calculators</button>
+                        <div class="panel"></div>
+                    </div>
+
+                </section>
+
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        <p>© 2025 Paytm. All rights reserved.</p>
+                    </div>
+
+                    <div class="social-links">
+
+                        <img
+                            src="https://pwebassets.paytm.com/commonwebassets/paytmweb/footer/images/social/facebook.svg">
+                        <img
+                            src="https://pwebassets.paytm.com/commonwebassets/paytmweb/footer/images/social/twitter.svg">
+                        <img
+                            src="https://pwebassets.paytm.com/commonwebassets/paytmweb/footer/images/social/youtube.svg">
+                        <img
+                            src="https://pwebassets.paytm.com/commonwebassets/paytmweb/footer/images/social/linkedin.svg">
+                        <img
+                            src="https://pwebassets.paytm.com/commonwebassets/paytmweb/footer/images/social/instagram.svg">
+
+                    </div>
+                </div>
+        </div>
+
+
+        <div class="footer-stripes"></div>
+        </footer>
+
+        </div>
+
+
+
+
+</body>
+
+</html>
